@@ -1,0 +1,21 @@
+# What the invited media partner puts in environments/common.tfvars of THEIR copy of this repository
+# (create_collaboration = false, collaboration_id = "<id shared by the retailer>").
+datasets = {
+  media_exposures = {
+    description = "Pseudonymised campaign exposures, one row per exposure."
+    columns = [
+      { name = "customer_hash", type = "string" },
+      { name = "campaign_id", type = "string" },
+      { name = "channel", type = "string" },
+      { name = "exposure_date", type = "date" },
+      { name = "impressions", type = "int" },
+    ]
+    join_columns      = ["customer_hash"]
+    dimension_columns = ["campaign_id", "channel", "exposure_date"]
+    aggregate_columns = [
+      { function = "COUNT_DISTINCT", column_names = ["customer_hash"] },
+      { function = "SUM", column_names = ["impressions"] },
+    ]
+    output_constraint_column = "customer_hash"
+  }
+}
