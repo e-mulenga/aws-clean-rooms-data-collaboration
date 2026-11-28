@@ -87,11 +87,12 @@ The deploying identity must be a Lake Formation administrator in eu-west-1. Firs
 
 `ci.yml` (fmt, validate, unit tests), `security.yml` (tfsec, checkov, trivy, gitleaks, bandit), `deploy.yml` (plan on pull request, apply on merge through OIDC roles).
 
+---
+
 ## 👤 Author
 
 **Emmanuel Mulenga** — Multi-Cloud Engineer
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-emmanuel--mulenga-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-mulenga)
-[![GitHub](https://img.shields.io/badge/GitHub-e--mulenga-181717?logo=github&logoColor=white)](https://github.com/e-mulenga)
+- 🌐 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-mulenga)
+- 💻 [![GitHub Profile](https://img.shields.io/badge/GitHub-e--mulenga-181717?style=flat&logo=github)](https://github.com/e-mulenga)
 
 ---
